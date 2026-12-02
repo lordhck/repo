@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Core Package Repository</title>
-<link rel="icon" href="static/package.svg" type="image/svg+xml">
-<link rel="stylesheet" href="static/style.css">
+<link rel="icon" href="static/icns/package.svg" type="image/svg+xml">
+<link rel="stylesheet" href="static/css/style.css">
 <script>
 var t;try{t=localStorage.getItem("theme")}catch(e){}
 document.documentElement.classList.toggle("dark",t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches));
 </script>
-<script src="static/app.js" defer></script>
+<script src="static/js/app.js" defer></script>
 </head>
 <body>
-<header><a href="/" class="brand"><img src="static/package.svg" class="logo" alt="">Core Package Repository</a><span id="arch"></span>
+<header><a href="/" class="brand"><img src="static/icns/package.svg" class="logo" alt="">Core Package Repository</a><span id="arch"></span>
 <label class="toggle"><input type="checkbox" id="dark-mode" aria-label="Dark mode"><span class="slider"></span></label>
 </header>
 <main>
@@ -38,8 +38,10 @@ document.documentElement.classList.toggle("dark",t==="dark"||(t!=="light"&&match
 <div class="term"><code id="d-install"></code><button type="button" id="copy">Copy</button></div>
 <div class="box"><h2>Details</h2><table>
 <tr><td>Architecture</td><td id="d-arch"></td></tr>
+<tr><td>Origin</td><td id="d-origin"></td></tr>
+<tr><td>Maintainer</td><td id="d-maint"></td></tr>
 <tr><td>Size</td><td id="d-size"></td></tr>
-<tr><td>SHA-256</td><td class="sum"><code id="d-sum"></code></td></tr>
+<tr><td>SHA-256</td><td><button type="button" class="sum" id="copy-sum" title="Copy SHA-256" aria-label="Copy SHA-256"><code id="d-sum"></code><span class="icon"></span></button></td></tr>
 <tr><td>Download</td><td><a id="d-file"></a></td></tr>
 </table></div>
 <div class="cols">
