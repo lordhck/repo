@@ -1,7 +1,8 @@
-// index.html is served from the repo root, with static/ and the x86_64/ dir
+// index.html is served from the repo root, with static/ and the core/ dir
 // (INDEX and the *.tar.xz files) next to it.
 // INDEX lines: name|version|file|size|sha256|depends|origin|maintainer|desc
 // Lines starting with @ are metadata, such as @serial|<timestamp>.
+const REPO = "core";
 const ARCH = "x86_64";
 
 const $ = (id) => document.getElementById(id);
@@ -57,7 +58,7 @@ function showPkg(p) {
   $("d-size").textContent = human(p.size);
   $("d-sum").textContent = p.sum;
   $("d-file").textContent = p.file;
-  $("d-file").href = ARCH + "/" + encodeURIComponent(p.file);
+  $("d-file").href = REPO + "/" + encodeURIComponent(p.file);
   $("d-install").textContent = "core add " + p.name;
   const rd = rdeps.get(p.name) || [];
   fillList($("p-deps"), p.deps);
@@ -86,7 +87,7 @@ async function main() {
   $("arch").textContent = ARCH;
   let text;
   try {
-    const res = await fetch(ARCH + "/INDEX", { cache: "no-cache" });
+    const res = await fetch(REPO + "/INDEX", { cache: "no-cache" });
     if (!res.ok) throw new Error(res.status + " " + res.statusText);
     text = await res.text();
   } catch (e) {
