@@ -1,0 +1,15 @@
+@serial|20261202004903
+base|0.1.1|base-0.1.1.tar.xz|1456|a17a1d72de19687965476950c4bf8d45247d343e5328be8ffd88032dadedb707||core|Lord J. Hackwell <code+sign@lordhck.com>|Core Linux base system configuration
+bash|5.2.37-r0|bash-5.2.37-r0.tar.xz|363460|31956dcab7b47615b6995a105fb1639a91061deda3a38e4c63a20209040587ec|busybox-binsh musl readline|alpine|Lord J. Hackwell <code+sign@lordhck.com>|The GNU Bourne Again shell
+busybox|1.37.0-r20|busybox-1.37.0-r20.tar.xz|445748|a64ad6668adbce642a157754c2e6b206ac199cd85e83dd93ec00d111cf5885f7|musl|alpine|Lord J. Hackwell <code+sign@lordhck.com>|Size optimized toolbox of many common UNIX utilities
+busybox-binsh|1.37.0-r20|busybox-binsh-1.37.0-r20.tar.xz|524|b5fef7697302e1d69dd6b0a66c97f8d60a33dd813911d9951f46b3d04c6416ff|busybox|alpine|Lord J. Hackwell <code+sign@lordhck.com>|busybox ash /bin/sh
+busybox-static|1.37.0-r20|busybox-static-1.37.0-r20.tar.xz|567020|61c27c0aab50e77076474409a7738f6316848a82847ef052db945408d89a1373||alpine|Lord J. Hackwell <code+sign@lordhck.com>|Statically linked Busybox
+busybox-suid|1.37.0-r20|busybox-suid-1.37.0-r20.tar.xz|2568|9711973f9b6c9d475b69c5d5ba757113ef89a7f23cfa64d421e9dc67f785ab97|busybox musl|alpine|Lord J. Hackwell <code+sign@lordhck.com>|suid binaries of Busybox
+install-scripts|0.2.2|install-scripts-0.2.2.tar.xz|6788|7506aa615a253472704ba68c83a6efdf7c434bddc659d5022319f54cea88011e|bash|core|Lord J. Hackwell <code+sign@lordhck.com>|Tools to build and install Core
+kbd-bkeymaps|2.7.1-r1|kbd-bkeymaps-2.7.1-r1.tar.xz|599648|a6a1aec39f446ecab47c5142627093a08e4090b6757d3031ab830c90d31a4cf6||alpine|Lord J. Hackwell <code+sign@lordhck.com>|X.org-derived binary keymaps
+libncursesw|6.5_p20250503-r0|libncursesw-6.5_p20250503-r0.tar.xz|129460|3d281017f6ec6eacb20211cb37dda38080f34e59a5af801eefdf28540e6ab3c0|ncurses-terminfo-base musl|alpine|Lord J. Hackwell <code+sign@lordhck.com>|Console display library (libncursesw)
+musl|1.2.5-r13|musl-1.2.5-r13.tar.xz|358592|73cf52ba1b0b60b6a32be74c67a9b236d71094c88d8b7ae2d7cdb5d5b433273a||alpine|Lord J. Hackwell <code+sign@lordhck.com>|musl C library
+ncurses-terminfo-base|6.5_p20250503-r0|ncurses-terminfo-base-6.5_p20250503-r0.tar.xz|12996|14e318890eca025971de2ccf3cadfcecf87edf0977a8ac7676aa2251775ae96d||alpine|Lord J. Hackwell <code+sign@lordhck.com>|Descriptions of common terminals
+readline|8.2.13-r1|readline-8.2.13-r1.tar.xz|101776|9a43929dc40b458556789679e0a20b8e9493f46e2f259195d4633c29039a294d|libncursesw musl|alpine|Lord J. Hackwell <code+sign@lordhck.com>|GNU readline library
+setup-scripts|0.1.0|setup-scripts-0.1.0.tar.xz|3524|72f34eafb0545ef6691f04d817af7a316963771d78125e87876a35c12a86fce9|bash|core|Lord J. Hackwell <code+sign@lordhck.com>|Scripts to configure an installed Core
+tzdata|2026f-r0|tzdata-2026f-r0.tar.xz|82056|95155dee5f39ad407c8544ead94d55bfe0c435f0e9d32d4caf1424639540832a||alpine|Lord J. Hackwell <code+sign@lordhck.com>|Timezone data

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Core Package Repository</title>
+<link rel="icon" href="static/icns/package.svg" type="image/svg+xml">
+<link rel="stylesheet" href="static/css/style.css">
+<script>
+var t;try{t=localStorage.getItem("theme")}catch(e){}
+document.documentElement.classList.toggle("dark",t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches));
+</script>
+<script src="static/js/app.js" defer></script>
+</head>
+<body>
+<header><a href="/" class="brand"><img src="static/icns/package.svg" class="logo" alt="">Core Package Repository</a><span id="arch"></span>
+<label class="toggle"><input type="checkbox" id="dark-mode" aria-label="Dark mode"><span class="slider"></span></label>
+</header>
+<main>
+<section id="list-view">
+<label class="search">
+<input id="q" type="search" placeholder="Search packages..." aria-label="Search packages" autofocus>
+</label>
+<table>
+<thead><tr><th>Package</th><th>Version</th><th class="hide-s">Description</th></tr></thead>
+<tbody id="list"></tbody>
+</table>
+<noscript><p class="muted">JavaScript is off. Raw index: <a href="x86_64/INDEX">x86_64/INDEX</a></p></noscript>
+</section>
+<section id="not-found" hidden>
+<a href="./" class="back">All packages</a>
+<h1>Package not found: <span id="nf-name"></span></h1>
+</section>
+<section id="pkg-view" hidden>
+<a href="./" class="back">All packages</a>
+<h1><span id="p-name"></span> <span id="p-ver" class="badge"></span></h1>
+<p id="p-desc" class="desc"></p>
+<div class="term"><code id="d-install"></code><button type="button" id="copy">Copy</button></div>
+<div class="box"><h2>Details</h2><table>
+<tr><td>Architecture</td><td id="d-arch"></td></tr>
+<tr><td>Origin</td><td id="d-origin"></td></tr>
+<tr><td>Maintainer</td><td id="d-maint"></td></tr>
+<tr><td>Size</td><td id="d-size"></td></tr>
+<tr><td>SHA-256</td><td><button type="button" class="sum" id="copy-sum" title="Copy SHA-256" aria-label="Copy SHA-256"><code id="d-sum"></code><span class="icon"></span></button></td></tr>
+<tr><td>Download</td><td><a id="d-file"></a></td></tr>
+</table></div>
+<div class="cols">
+<div class="box"><h2>Depends <span id="n-deps" class="count"></span></h2><ul id="p-deps" class="chips"></ul></div>
+<div class="box"><h2>Required by <span id="n-rdeps" class="count"></span></h2><ul id="p-rdeps" class="chips"></ul></div>
+</div>
+</section>
+<p id="error" class="muted" hidden></p>
+</main>
+<footer>
+<span id="foot"></span>
+<button type="button" id="theme-cycle" title="Switch theme">theme: <span class="theme-value">system</span></button>
+</footer>
+</body>
+</html>
